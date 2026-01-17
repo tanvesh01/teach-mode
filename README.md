@@ -7,7 +7,7 @@ Instead of giving you complete solutions, the agent leaves **intentional learnin
 ## Install
 
 ```bash
-npx add-skill <your-username>/teach-mode
+npx add-skill tanvesh01/teach-mode
 ```
 
 ## How It Works
